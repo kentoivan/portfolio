@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="1000"><g clip-path="url(#SvgjsClipPath1133)"><rect width="1000" height="1000" fill="#060606"></rect><g transform="matrix(5,0,0,5,0,0)"><svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" fill="none"><g clip-path="url(#clip0_65_2)">
+<path d="M200 0H0V200H200V0Z" fill="url(#paint0_linear_65_2)"></path>
+<path d="M63.044 147V53.9H84.324V87.815L115.579 53.9H143.509L104.54 95.928L144.839 147H118.372L90.442 111.09L84.324 117.607V147H63.044Z" fill="url(#paint1_linear_65_2)"></path>
+</g><defs>
+<linearGradient id="paint0_linear_65_2" x1="0.5" y1="-0.207106" x2="141.921" y2="141.214" gradientUnits="userSpaceOnUse">
+<stop></stop>
+<stop offset="1"></stop>
+</linearGradient>
+<linearGradient id="paint1_linear_65_2" x1="100.5" y1="20" x2="100.5" y2="180" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"></stop>
+<stop offset="1" stop-color="#ADADAD"></stop>
+</linearGradient>
+<clipPath id="clip0_65_2">
+<rect width="200" height="200" fill="white"></rect>
+</clipPath>
+<clipPath id="SvgjsClipPath1133"><rect width="1000" height="1000" x="0" y="0" rx="200" ry="200"></rect></clipPath></defs></svg></g></g></svg>
